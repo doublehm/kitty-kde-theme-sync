@@ -1,0 +1,12 @@
+[Unit]
+Description=kitty-kde-theme-sync — sync kitty terminal colors with KDE color scheme
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/kde-theme-sync --verbose
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target
